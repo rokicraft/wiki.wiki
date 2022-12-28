@@ -1,6 +1,9 @@
 ###### サーバ設定
 
 ```
+[起動オプション]
+-ActiveEvent=None
+
 [GameUserSettings.ini]
 XPMultiplier=20
 HarvestAmountMultiplier=4
