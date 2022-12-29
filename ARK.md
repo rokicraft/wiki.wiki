@@ -1,11 +1,31 @@
-# ARK Server
+## Server Settings
 
-## サーバ設定
+Docker: https://hub.docker.com/r/hermsi/ark-server/
+
+example `.env`:
+
+```
+SESSION_NAME=rokicraft
+SERVER_MAP=TheIsland
+SERVER_PASSWORD=
+ADMIN_PASSWORD=
+MAX_PLAYERS=20
+UPDATE_ON_START=true
+BACKUP_ON_STOP=false
+PRE_UPDATE_BACKUP=true
+WARN_ON_STOP=true
+```
+
+Added to docker-compose.yml, `command: --arkopt,-ActiveEvent=none`
+
+https://github.com/Hermsi1337/docker-ark-server/issues/40
+
+## Game Settings
 
 ### TheIsland
 
 ```
-[起動オプション]
+[ARGS]
 -ActiveEvent=None
 
 [GameUserSettings.ini]
