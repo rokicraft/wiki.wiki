@@ -1,6 +1,8 @@
-# サーバ設定
+# ARK Server
 
-## TheIsland
+## サーバ設定
+
+### TheIsland
 
 ```
 [起動オプション]
@@ -20,3 +22,7 @@ NightTimeSpeedScale=4.0
 [Game.ini]
 EggHatchSpeedMultiplier=60.0
 ```
+
+### Fjordur
+
+COMMING SOON.
