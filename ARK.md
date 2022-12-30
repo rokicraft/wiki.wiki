@@ -40,6 +40,8 @@ https://github.com/Hermsi1337/docker-ark-server/issues/40
 
 Game.ini should be read-only. `chmod 400 Game.ini`
 
+`[/Script/ShooterGame.ShooterGameMode]` must be written at the top of Game.ini.
+
 ### TheIsland
 
 ```
@@ -62,7 +64,6 @@ DisableDinoDecayPvE=True
 DisableWeatherFog=True
 
 [Game.ini]
-EggHatchSpeedMultiplier=60.0
 MatingIntervalMultiplier=0.25
 MatingSpeedMultiplier=2.0
 EggHatchSpeedMultiplier=30
@@ -98,7 +99,6 @@ DisableDinoDecayPvE=True
 DisableWeatherFog=True
 
 [Game.ini]
-EggHatchSpeedMultiplier=60.0
 MatingIntervalMultiplier=0.25
 MatingSpeedMultiplier=2.0
 EggHatchSpeedMultiplier=30
