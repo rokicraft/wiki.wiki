@@ -1,6 +1,7 @@
 # Valheim Dedicated Server
 
 非公式サーバです．
+ghcr.io/lloesche/valheim-serverをベースに構築されています．
 
 ## Valheim Server 2023
 
